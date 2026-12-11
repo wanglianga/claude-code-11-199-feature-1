@@ -1,0 +1,20 @@
+# 一键启动：docker compose up --build
+# 访问 http://127.0.0.1:8080 （可用 PORT 环境变量改宿主机端口）
+services:
+  e-paper-proof-desk:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: e-paper-proof-desk:1.1.0
+    container_name: e-paper-proof-desk
+    ports:
+      - "${PORT:-8080}:80"
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Shanghai
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
