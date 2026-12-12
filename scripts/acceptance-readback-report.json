@@ -1,0 +1,629 @@
+{
+  "generatedAt": "2026-12-12T00:11:10.940Z",
+  "viewport": {
+    "width": 800,
+    "height": 640
+  },
+  "budget": {
+    "limit": 130000,
+    "expectedSixChecks": 110592,
+    "actual": 110592
+  },
+  "allPassed": true,
+  "assertionCount": 120,
+  "failures": [],
+  "steps": [
+    {
+      "id": "S1",
+      "title": "B版东厅 × 东厅未更新·正装",
+      "transition": {
+        "kind": "initial",
+        "note": "首次核对：B 版目标·东厅(位置0)，设备 east-old 东厅未更新，正装"
+      },
+      "identity": "B-0/east-old/0",
+      "expected": {
+        "total": 241,
+        "red": 208,
+        "black": 33,
+        "pass": false,
+        "status": "存在差异",
+        "signable": false,
+        "positionMatch": true
+      },
+      "statusText": "存在差异",
+      "statusAttrs": {
+        "key": "B-0/east-old/0",
+        "affected": "241",
+        "red": "208",
+        "black": "33",
+        "positionMatch": "true",
+        "pass": "false"
+      },
+      "signDisabled": true,
+      "canvas": {
+        "target": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "device": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "difference": {
+          "ok": true,
+          "mismatchedBytes": 0
+        }
+      },
+      "readback": {
+        "newEntries": [
+          {
+            "seq": 1,
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "cumulative": 18432,
+            "context": {
+              "identity": "B-0/east-old/0",
+              "targetKey": "B-0",
+              "device": "east-old",
+              "inverted": "0",
+              "sourcePosition": "0",
+              "selectedPosition": "0"
+            }
+          }
+        ],
+        "gidDuring": [
+          {
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "ts": 788.3000000007451
+          }
+        ],
+        "meterTotal": 18432
+      },
+      "recordsText": null,
+      "storedRecords": null
+    },
+    {
+      "id": "S2",
+      "title": "B版东厅 × 东厅未更新·倒装",
+      "transition": {
+        "kind": "same-device-orientation",
+        "note": "同一设备 east-old 切换装向：正装 → 倒装（行列均反向）"
+      },
+      "identity": "B-0/east-old/1",
+      "expected": {
+        "total": 241,
+        "red": 208,
+        "black": 33,
+        "pass": false,
+        "status": "存在差异",
+        "signable": false,
+        "positionMatch": true
+      },
+      "statusText": "存在差异",
+      "statusAttrs": {
+        "key": "B-0/east-old/1",
+        "affected": "241",
+        "red": "208",
+        "black": "33",
+        "positionMatch": "true",
+        "pass": "false"
+      },
+      "signDisabled": true,
+      "canvas": {
+        "target": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "device": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "difference": {
+          "ok": true,
+          "mismatchedBytes": 0
+        }
+      },
+      "readback": {
+        "newEntries": [
+          {
+            "seq": 2,
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "cumulative": 36864,
+            "context": {
+              "identity": "B-0/east-old/1",
+              "targetKey": "B-0",
+              "device": "east-old",
+              "inverted": "1",
+              "sourcePosition": "0",
+              "selectedPosition": "0"
+            }
+          }
+        ],
+        "gidDuring": [
+          {
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "ts": 1005.1999999992549
+          }
+        ],
+        "meterTotal": 36864
+      },
+      "recordsText": null,
+      "storedRecords": null
+    },
+    {
+      "id": "S3",
+      "title": "B版东厅 × 东厅已更新·倒装（签认①）",
+      "transition": {
+        "kind": "device-change",
+        "note": "更换设备：east-old(东厅未更新) → east-new(东厅已更新)，装向保持倒装"
+      },
+      "identity": "B-0/east-new/1",
+      "expected": {
+        "total": 0,
+        "red": 0,
+        "black": 0,
+        "pass": true,
+        "status": "可以签认",
+        "signable": true,
+        "positionMatch": true
+      },
+      "statusText": "可以签认",
+      "statusAttrs": {
+        "key": "B-0/east-new/1",
+        "affected": "0",
+        "red": "0",
+        "black": "0",
+        "positionMatch": "true",
+        "pass": "true"
+      },
+      "signDisabled": false,
+      "canvas": {
+        "target": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "device": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "difference": {
+          "ok": true,
+          "mismatchedBytes": 0
+        }
+      },
+      "readback": {
+        "newEntries": [
+          {
+            "seq": 3,
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "cumulative": 55296,
+            "context": {
+              "identity": "B-0/east-new/1",
+              "targetKey": "B-0",
+              "device": "east-new",
+              "inverted": "1",
+              "sourcePosition": "0",
+              "selectedPosition": "0"
+            }
+          }
+        ],
+        "gidDuring": [
+          {
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "ts": 1138.3999999985099
+          }
+        ],
+        "meterTotal": 55296
+      },
+      "recordsText": "B-0/east-new",
+      "storedRecords": [
+        {
+          "id": "B-0-east-new-inv-1797034270091",
+          "key": "B-0",
+          "edition": "B",
+          "position": 0,
+          "positionLabel": "东厅",
+          "device": "east-new",
+          "deviceLabel": "东厅已更新",
+          "inverted": true,
+          "orientationLabel": "倒装",
+          "affected": 0,
+          "red": 0,
+          "black": 0,
+          "signedAt": "2026-12-12T00:11:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "B版北门 × 东厅已更新·正装（邻牌/错位置）",
+      "transition": {
+        "kind": "position-and-same-device-orientation",
+        "note": "目标展位切到北门(位置2)；同一设备 east-new 由倒装切回正装；回读来源仍是东厅(位置0)"
+      },
+      "identity": "B-2/east-new/0",
+      "expected": {
+        "total": 600,
+        "red": 195,
+        "black": 405,
+        "pass": false,
+        "status": "回读位置不符",
+        "signable": false,
+        "positionMatch": false
+      },
+      "statusText": "回读位置不符",
+      "statusAttrs": {
+        "key": "B-2/east-new/0",
+        "affected": "600",
+        "red": "195",
+        "black": "405",
+        "positionMatch": "false",
+        "pass": "false"
+      },
+      "signDisabled": true,
+      "canvas": {
+        "target": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "device": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "difference": {
+          "ok": true,
+          "mismatchedBytes": 0
+        }
+      },
+      "readback": {
+        "newEntries": [
+          {
+            "seq": 4,
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "cumulative": 73728,
+            "context": {
+              "identity": "B-2/east-new/0",
+              "targetKey": "B-2",
+              "device": "east-new",
+              "inverted": "0",
+              "sourcePosition": "0",
+              "selectedPosition": "2"
+            }
+          }
+        ],
+        "gidDuring": [
+          {
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "ts": 1337.699999999255
+          }
+        ],
+        "meterTotal": 73728
+      },
+      "recordsText": null,
+      "storedRecords": null
+    },
+    {
+      "id": "S5",
+      "title": "B版北门 × 北门未更新·倒装",
+      "transition": {
+        "kind": "device-change-and-orientation",
+        "note": "更换设备：east-new → north-old(北门未更新)，同时正装 → 倒装"
+      },
+      "identity": "B-2/north-old/1",
+      "expected": {
+        "total": 162,
+        "red": 129,
+        "black": 33,
+        "pass": false,
+        "status": "存在差异",
+        "signable": false,
+        "positionMatch": true
+      },
+      "statusText": "存在差异",
+      "statusAttrs": {
+        "key": "B-2/north-old/1",
+        "affected": "162",
+        "red": "129",
+        "black": "33",
+        "positionMatch": "true",
+        "pass": "false"
+      },
+      "signDisabled": true,
+      "canvas": {
+        "target": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "device": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "difference": {
+          "ok": true,
+          "mismatchedBytes": 0
+        }
+      },
+      "readback": {
+        "newEntries": [
+          {
+            "seq": 5,
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "cumulative": 92160,
+            "context": {
+              "identity": "B-2/north-old/1",
+              "targetKey": "B-2",
+              "device": "north-old",
+              "inverted": "1",
+              "sourcePosition": "2",
+              "selectedPosition": "2"
+            }
+          }
+        ],
+        "gidDuring": [
+          {
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "ts": 1532.0999999977648
+          }
+        ],
+        "meterTotal": 92160
+      },
+      "recordsText": null,
+      "storedRecords": null
+    },
+    {
+      "id": "S6",
+      "title": "B版北门 × 北门已更新·正装（签认②）",
+      "transition": {
+        "kind": "device-change-and-orientation",
+        "note": "更换设备：north-old(北门未更新) → north-new(北门已更新)，同时倒装 → 正装"
+      },
+      "identity": "B-2/north-new/0",
+      "expected": {
+        "total": 0,
+        "red": 0,
+        "black": 0,
+        "pass": true,
+        "status": "可以签认",
+        "signable": true,
+        "positionMatch": true
+      },
+      "statusText": "可以签认",
+      "statusAttrs": {
+        "key": "B-2/north-new/0",
+        "affected": "0",
+        "red": "0",
+        "black": "0",
+        "positionMatch": "true",
+        "pass": "true"
+      },
+      "signDisabled": false,
+      "canvas": {
+        "target": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "device": {
+          "ok": true,
+          "mismatchedBytes": 0
+        },
+        "difference": {
+          "ok": true,
+          "mismatchedBytes": 0
+        }
+      },
+      "readback": {
+        "newEntries": [
+          {
+            "seq": 6,
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "cumulative": 110592,
+            "context": {
+              "identity": "B-2/north-new/0",
+              "targetKey": "B-2",
+              "device": "north-new",
+              "inverted": "0",
+              "sourcePosition": "2",
+              "selectedPosition": "2"
+            }
+          }
+        ],
+        "gidDuring": [
+          {
+            "canvasId": "device-view",
+            "pixels": 18432,
+            "ts": 1723.199999999255
+          }
+        ],
+        "meterTotal": 110592
+      },
+      "recordsText": "B-0/east-new · B-2/north-new",
+      "storedRecords": [
+        {
+          "id": "B-0-east-new-inv-1797034270091",
+          "key": "B-0",
+          "edition": "B",
+          "position": 0,
+          "positionLabel": "东厅",
+          "device": "east-new",
+          "deviceLabel": "东厅已更新",
+          "inverted": true,
+          "orientationLabel": "倒装",
+          "affected": 0,
+          "red": 0,
+          "black": 0,
+          "signedAt": "2026-12-12T00:11:10.091Z"
+        },
+        {
+          "id": "B-2-north-new-norm-1797034270673",
+          "key": "B-2",
+          "edition": "B",
+          "position": 2,
+          "positionLabel": "北门",
+          "device": "north-new",
+          "deviceLabel": "北门已更新",
+          "inverted": false,
+          "orientationLabel": "正装",
+          "affected": 0,
+          "red": 0,
+          "black": 0,
+          "signedAt": "2026-12-12T00:11:10.673Z"
+        }
+      ]
+    },
+    {
+      "id": "R",
+      "title": "重开持久化",
+      "reopenedText": "B-0/east-new · B-2/north-new",
+      "reopenedRecords": [
+        {
+          "id": "B-0-east-new-inv-1797034270091",
+          "key": "B-0",
+          "edition": "B",
+          "position": 0,
+          "positionLabel": "东厅",
+          "device": "east-new",
+          "deviceLabel": "东厅已更新",
+          "inverted": true,
+          "orientationLabel": "倒装",
+          "affected": 0,
+          "red": 0,
+          "black": 0,
+          "signedAt": "2026-12-12T00:11:10.091Z"
+        },
+        {
+          "id": "B-2-north-new-norm-1797034270673",
+          "key": "B-2",
+          "edition": "B",
+          "position": 2,
+          "positionLabel": "北门",
+          "device": "north-new",
+          "deviceLabel": "北门已更新",
+          "inverted": false,
+          "orientationLabel": "正装",
+          "affected": 0,
+          "red": 0,
+          "black": 0,
+          "signedAt": "2026-12-12T00:11:10.673Z"
+        }
+      ],
+      "itemAttrs": [
+        {
+          "key": "B-0",
+          "position": "0",
+          "device": "east-new",
+          "inverted": "1",
+          "orientation": "倒装"
+        },
+        {
+          "key": "B-2",
+          "position": "2",
+          "device": "north-new",
+          "inverted": "0",
+          "orientation": "正装"
+        }
+      ],
+      "meterAfterReload": {
+        "budget": 130000,
+        "totalPixels": 0,
+        "remaining": 130000,
+        "reads": []
+      }
+    }
+  ],
+  "readbackEvents": [
+    {
+      "seq": 1,
+      "canvasId": "device-view",
+      "pixels": 18432,
+      "cumulative": 18432,
+      "context": {
+        "identity": "B-0/east-old/0",
+        "targetKey": "B-0",
+        "device": "east-old",
+        "inverted": "0",
+        "sourcePosition": "0",
+        "selectedPosition": "0"
+      }
+    },
+    {
+      "seq": 2,
+      "canvasId": "device-view",
+      "pixels": 18432,
+      "cumulative": 36864,
+      "context": {
+        "identity": "B-0/east-old/1",
+        "targetKey": "B-0",
+        "device": "east-old",
+        "inverted": "1",
+        "sourcePosition": "0",
+        "selectedPosition": "0"
+      }
+    },
+    {
+      "seq": 3,
+      "canvasId": "device-view",
+      "pixels": 18432,
+      "cumulative": 55296,
+      "context": {
+        "identity": "B-0/east-new/1",
+        "targetKey": "B-0",
+        "device": "east-new",
+        "inverted": "1",
+        "sourcePosition": "0",
+        "selectedPosition": "0"
+      }
+    },
+    {
+      "seq": 4,
+      "canvasId": "device-view",
+      "pixels": 18432,
+      "cumulative": 73728,
+      "context": {
+        "identity": "B-2/east-new/0",
+        "targetKey": "B-2",
+        "device": "east-new",
+        "inverted": "0",
+        "sourcePosition": "0",
+        "selectedPosition": "2"
+      }
+    },
+    {
+      "seq": 5,
+      "canvasId": "device-view",
+      "pixels": 18432,
+      "cumulative": 92160,
+      "context": {
+        "identity": "B-2/north-old/1",
+        "targetKey": "B-2",
+        "device": "north-old",
+        "inverted": "1",
+        "sourcePosition": "2",
+        "selectedPosition": "2"
+      }
+    },
+    {
+      "seq": 6,
+      "canvasId": "device-view",
+      "pixels": 18432,
+      "cumulative": 110592,
+      "context": {
+        "identity": "B-2/north-new/0",
+        "targetKey": "B-2",
+        "device": "north-new",
+        "inverted": "0",
+        "sourcePosition": "2",
+        "selectedPosition": "2"
+      }
+    }
+  ]
+}

@@ -1,4 +1,5 @@
-import { AREA, type Edition, type PositionIndex } from './imaging';
+import { type Edition, type PositionIndex } from './imaging';
+import { loadNativeColorSlots } from './frameData';
 
 /**
  * 设备来源目录。
@@ -8,6 +9,10 @@ import { AREA, type Edition, type PositionIndex } from './imaging';
  *   panels/A.raw = 旧版（未更新）三份切片：东厅(0) / 弧廊(1) / 北门(2)
  *   panels/B.raw = B 版（已更新）三份切片
  * 切片顺序与 {@link PositionIndex} 一致。
+ *
+ * 运行时不再整份拉取 55296 字节的 <edition>.raw，而是经 {@link loadPanelSlice}
+ * 取由同一批 raw 生成的紧凑三色帧 `panels/frames/<E>-<p>.color.ep`
+ * （2-bit 打包，4613 字节，解码后与 raw 切片逐槽一致）。
  */
 export type DeviceId = 'east-old' | 'east-new' | 'north-old' | 'north-new';
 
@@ -56,34 +61,13 @@ export const DEVICES: Readonly<Record<DeviceId, DeviceMeta>> = {
 
 export const DEVICE_IDS = Object.keys(DEVICES) as DeviceId[];
 
-/** 静态资源前缀：跟随 Vite base（构建为 './'，开发为 '/'）。 */
-const PANEL_BASE = `${import.meta.env.BASE_URL}panels/`;
-
-const bundleCache = new Map<Edition, Promise<Uint8Array>>();
-
-/** 读取整份 <edition>.raw（3 × 192×96），带缓存，避免重复网络读回。 */
-export function loadEditionBundle(edition: Edition): Promise<Uint8Array> {
-  const cached = bundleCache.get(edition);
-  if (cached) return cached;
-  const promise = fetch(`${PANEL_BASE}${edition}.raw`)
-    .then((response) => {
-      if (!response.ok) throw new Error(`展牌资料不可用：${edition}.raw (${response.status})`);
-      return response.arrayBuffer();
-    })
-    .then((buffer) => new Uint8Array(buffer));
-  bundleCache.set(edition, promise);
-  return promise;
-}
-
-/** 取某版次某展位的原生色槽切片（拷贝，调用方可自由变换）。 */
+/**
+ * 取某版次某展位的原生三色槽切片（拷贝，调用方可自由变换）。
+ * 与直接解析 public/panels/<edition>.raw 的对应 18432 字节切片逐槽相同。
+ */
 export async function loadPanelSlice(
   edition: Edition,
   position: PositionIndex | number,
 ): Promise<Uint8Array> {
-  const bundle = await loadEditionBundle(edition);
-  const start = position * AREA;
-  if (start + AREA > bundle.length) {
-    throw new Error(`展位切片越界：${edition}.raw#${position}`);
-  }
-  return bundle.slice(start, start + AREA);
+  return loadNativeColorSlots(edition, position);
 }

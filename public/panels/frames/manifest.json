@@ -1,0 +1,140 @@
+{
+  "format": "proof-frames/v1",
+  "geometry": {
+    "width": 192,
+    "height": 96,
+    "area": 18432
+  },
+  "encoding": {
+    "black": "documented-update-v1: [encoding=1][rectCount=1][x,y,w,h u16LE][2bit packed black-projected slots]",
+    "color": "documented-ep-v1: [0x45,0x50][encoding=1][editionCode][panel][2bit packed native slots]"
+  },
+  "frames": [
+    {
+      "edition": "A",
+      "panel": 0,
+      "positionLabel": "东厅",
+      "nativeCounts": {
+        "paper": 15989,
+        "black": 2145,
+        "red": 298
+      },
+      "blackFrame": {
+        "file": "panels/frames/A-0.black.upd",
+        "bytes": 4618,
+        "packedBytes": 4608,
+        "budget16KiB": true
+      },
+      "colorFrame": {
+        "file": "panels/frames/A-0.color.ep",
+        "bytes": 4613,
+        "packedBytes": 4608
+      }
+    },
+    {
+      "edition": "A",
+      "panel": 1,
+      "positionLabel": "弧廊",
+      "nativeCounts": {
+        "paper": 15802,
+        "black": 2190,
+        "red": 440
+      },
+      "blackFrame": {
+        "file": "panels/frames/A-1.black.upd",
+        "bytes": 4618,
+        "packedBytes": 4608,
+        "budget16KiB": true
+      },
+      "colorFrame": {
+        "file": "panels/frames/A-1.color.ep",
+        "bytes": 4613,
+        "packedBytes": 4608
+      }
+    },
+    {
+      "edition": "A",
+      "panel": 2,
+      "positionLabel": "北门",
+      "nativeCounts": {
+        "paper": 15880,
+        "black": 2112,
+        "red": 440
+      },
+      "blackFrame": {
+        "file": "panels/frames/A-2.black.upd",
+        "bytes": 4618,
+        "packedBytes": 4608,
+        "budget16KiB": true
+      },
+      "colorFrame": {
+        "file": "panels/frames/A-2.color.ep",
+        "bytes": 4613,
+        "packedBytes": 4608
+      }
+    },
+    {
+      "edition": "B",
+      "panel": 0,
+      "positionLabel": "东厅",
+      "nativeCounts": {
+        "paper": 15814,
+        "black": 2178,
+        "red": 440
+      },
+      "blackFrame": {
+        "file": "panels/frames/B-0.black.upd",
+        "bytes": 4618,
+        "packedBytes": 4608,
+        "budget16KiB": true
+      },
+      "colorFrame": {
+        "file": "panels/frames/B-0.color.ep",
+        "bytes": 4613,
+        "packedBytes": 4608
+      }
+    },
+    {
+      "edition": "B",
+      "panel": 1,
+      "positionLabel": "弧廊",
+      "nativeCounts": {
+        "paper": 15769,
+        "black": 2223,
+        "red": 440
+      },
+      "blackFrame": {
+        "file": "panels/frames/B-1.black.upd",
+        "bytes": 4618,
+        "packedBytes": 4608,
+        "budget16KiB": true
+      },
+      "colorFrame": {
+        "file": "panels/frames/B-1.color.ep",
+        "bytes": 4613,
+        "packedBytes": 4608
+      }
+    },
+    {
+      "edition": "B",
+      "panel": 2,
+      "positionLabel": "北门",
+      "nativeCounts": {
+        "paper": 15910,
+        "black": 2145,
+        "red": 377
+      },
+      "blackFrame": {
+        "file": "panels/frames/B-2.black.upd",
+        "bytes": 4618,
+        "packedBytes": 4608,
+        "budget16KiB": true
+      },
+      "colorFrame": {
+        "file": "panels/frames/B-2.color.ep",
+        "bytes": 4613,
+        "packedBytes": 4608
+      }
+    }
+  ]
+}

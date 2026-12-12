@@ -1,6 +1,8 @@
+import { useSyncExternalStore } from 'react';
 import type { SignRecord } from '../proof/records';
 import type { ReadbackSnapshot } from '../proof/readbackMeter';
 import type { ActivityEntry } from '../proof/activity';
+import { frameLoadMeter, BLACK_FIRST_LOOK_BUDGET_BYTES } from '../proof/frameData';
 
 /** 签认记录面板：紧凑机器可读行沿用基线 #records 契约，下方给出可审计明细。 */
 export function RecordsPanel({
@@ -67,7 +69,7 @@ export function ReadbackPanel({
         data-reads={snapshot.reads.length}
       >
         累计读回 {snapshot.totalPixels} / {snapshot.budget} 原生像素（{snapshot.reads.length} 次
-          × 192×96 = {192 * 96}）
+        × 192×96 = {192 * 96}）
       </output>
       <progress
         id="readback-progress"
@@ -99,6 +101,67 @@ export function ReadbackPanel({
           <li key={a.id} data-kind={a.kind} className={`activity-${a.kind}`}>
             <span className="log-time">{a.at}</span>
             <span className="log-body">{a.text}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+/**
+ * 校样帧资料台账：逐次记录黑字首看 / 三色恢复实际收到的帧字节与等待，
+ * 并给出首次黑字 16 KiB 预算的实时判定。
+ */
+export function FrameLogPanel() {
+  const loads = useSyncExternalStore(frameLoadMeter.subscribe, frameLoadMeter.getSnapshot);
+  const receivedBytes = loads.reduce((sum, record) => sum + record.bytes, 0);
+  const firstBlack = loads.find((record) => record.mode === 'black' && !record.cached);
+  const firstBlackPass = firstBlack ? firstBlack.bytes <= BLACK_FIRST_LOOK_BUDGET_BYTES : null;
+
+  return (
+    <section className="card card-frame" aria-labelledby="frame-log-title">
+      <h2 id="frame-log-title">黑字首看 · 三色恢复资料台账</h2>
+      <output
+        id="frame-meter"
+        className="meter"
+        data-loads={loads.length}
+        data-received-bytes={receivedBytes}
+        data-budget={BLACK_FIRST_LOOK_BUDGET_BYTES}
+      >
+        帧资料累计收到 {receivedBytes} B（首黑预算 {BLACK_FIRST_LOOK_BUDGET_BYTES} B = 16 KiB）
+      </output>
+      {firstBlack && (
+        <p
+          id="first-black-budget"
+          className={`frame-budget-note ${firstBlackPass ? 'ok' : 'bad'}`}
+          data-bytes={firstBlack.bytes}
+          data-limit={BLACK_FIRST_LOOK_BUDGET_BYTES}
+          data-pass={firstBlackPass ? 'true' : 'false'}
+        >
+          首次黑字帧 <code>{firstBlack.url.split('/').pop()}</code> 实际收到 {firstBlack.bytes} B
+          （≈ {(firstBlack.bytes / 1024).toFixed(2)} KiB）≤ 16 KiB：{firstBlackPass ? '达标' : '超标'}；
+          该帧仅含当前版原生黑墨，红槽位置留纸白。
+        </p>
+      )}
+      <ol id="frame-log" className="log frame-log" aria-label="校样帧加载明细">
+        {loads.length === 0 && <li className="empty">尚未加载校样帧</li>}
+        {loads.map((r) => (
+          <li
+            key={r.seq}
+            data-seq={r.seq}
+            data-key={r.key}
+            data-mode={r.mode}
+            data-edition={r.edition}
+            data-position={r.position}
+            data-cached={r.cached ? '1' : '0'}
+            data-bytes={r.bytes}
+            data-ms={r.durationMs}
+          >
+            <span className="log-seq">#{r.seq}</span>
+            <span className="log-body">
+              <code>{r.url.split('/').pop()}</code> · {r.key} ·{' '}
+              {r.cached ? '缓存命中，新增资料 0 B' : `实际收到 ${r.bytes} B · 解码等待 ${r.durationMs} ms`}
+            </span>
           </li>
         ))}
       </ol>

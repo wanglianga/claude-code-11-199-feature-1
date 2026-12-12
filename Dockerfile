@@ -15,11 +15,12 @@ ENV npm_config_registry=https://registry.npmmirror.com \
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
 
-# 拷贝源码与静态数据并构建（tsc 严格类型检查 + vite 生产构建）
+# 拷贝源码与静态数据并构建（先由随题 raw 生成黑字/三色紧凑帧，再 tsc 严格检查 + vite 构建）
 COPY tsconfig.json vite.config.ts index.html ./
+COPY scripts/build-proof-frames.mjs ./scripts/build-proof-frames.mjs
 COPY src ./src
 COPY public ./public
-RUN npm run build
+RUN npm run build:frames && npm run build
 
 # —— 静态发布阶段 ——
 FROM nginx:alpine AS serve

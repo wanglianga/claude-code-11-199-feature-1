@@ -508,3 +508,145 @@ progress::-moz-progress-bar {
     margin-top: 10px;
   }
 }
+
+/* —— 黑字 / 三色模式切换（本题 199）—— */
+.control-mode {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 12px 8px;
+  margin: 0;
+  min-width: 268px;
+  flex: 1 1 268px;
+  background: #fffdf6;
+}
+
+.control-mode legend {
+  padding: 0 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.mode-switch {
+  display: flex;
+  gap: 8px;
+}
+
+.mode-btn {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 7px 12px;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+  /* 不做背景/文字颜色过渡：模式切换与「画面完整」信号同步，截图与外部读取即为确定态 */
+}
+
+.mode-btn .mode-hint {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.mode-btn:hover {
+  border-color: #2f6f4f;
+}
+
+.mode-btn.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.mode-btn.active .mode-hint {
+  color: #c9d4ca;
+}
+
+.mode-btn:focus-visible {
+  outline: 2px solid #2f6f4f;
+  outline-offset: 1px;
+}
+
+.mode-legacy {
+  margin-top: 7px;
+  padding-bottom: 0;
+  white-space: normal;
+  font-size: 12px;
+}
+
+.canvas-proof canvas#screen[hidden] {
+  display: none;
+}
+
+.proof-state-line {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* —— 帧资料台账 —— */
+.card-frame {
+  grid-column: 1 / -1;
+}
+
+.frame-budget-note {
+  margin: 6px 0 0;
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  border: 1px solid var(--line);
+  background: #f3f7f2;
+}
+
+.frame-budget-note.ok {
+  border-color: #9cc7ab;
+  background: #eef7f0;
+  color: var(--ok);
+}
+
+.frame-budget-note.bad {
+  border-color: #dfa7ab;
+  background: #fbecec;
+  color: var(--bad);
+}
+
+.frame-log {
+  max-height: 190px;
+  overflow: auto;
+}
+
+.frame-log li {
+  display: flex;
+  gap: 8px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: #f6f8f4;
+  font-size: 12px;
+}
+
+.frame-log li[data-mode="black"] {
+  background: #eef1ec;
+}
+
+.frame-log code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color: #274d3a;
+}
+
+/* 三卡片时帧台账整行；800×640 高度下限制日志高度避免过长 */
+@media (min-width: 761px) {
+  .side-grid:has(.card-frame) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+  .card-frame {
+    grid-column: 1 / -1;
+  }
+}

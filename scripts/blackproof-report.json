@@ -1,0 +1,1706 @@
+{
+  "task": "199-东厅黑字校样与三色恢复",
+  "generatedAt": "2026-12-12T00:14:25.815Z",
+  "environment": {
+    "node": "v22.14.0",
+    "playwright": "1.65.1",
+    "chromium": "159.0.8154.6",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+    "viewport": {
+      "width": 800,
+      "height": 640,
+      "deviceScaleFactor": 1
+    },
+    "cache": "launch 新浏览器 + browser.newContext()，空缓存新会话",
+    "baseUrl": "http://127.0.0.1:4173/"
+  },
+  "budget": {
+    "limitBytes": 16384,
+    "blackArtifact": "panels/frames/A-0.black.upd",
+    "blackArtifactBodyBytes": 4618,
+    "blackArtifactContentLengthHeader": 0,
+    "panelTransferSizeSum": 462,
+    "panelEncodedBodySum": 162,
+    "panelResponseBodySum": 4618,
+    "panelRequestCount": 1,
+    "pass": true
+  },
+  "allPassed": true,
+  "assertionCount": 79,
+  "checks": [
+    {
+      "ok": true,
+      "message": "产物 A-0.black.upd 4618 B <= 16 KiB",
+      "details": {
+        "artifact": "A-0.black.upd",
+        "bytes": 4618,
+        "sizeUnder16KiB": true,
+        "decodesToCorrectBlackProjection": true,
+        "blackCounts": {
+          "paper": 16287,
+          "black": 2145,
+          "red": 0
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "产物 A-0.black.upd 独立解码==正确黑字投影（红槽=0）",
+      "details": {
+        "artifact": "A-0.black.upd",
+        "bytes": 4618,
+        "sizeUnder16KiB": true,
+        "decodesToCorrectBlackProjection": true,
+        "blackCounts": {
+          "paper": 16287,
+          "black": 2145,
+          "red": 0
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "产物 A-0.black.upd 解码后红墨槽数量为 0",
+      "details": {
+        "paper": 16287,
+        "black": 2145,
+        "red": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "产物 A-0.color.ep 独立解码==A.raw[0] 原生色槽",
+      "details": {
+        "artifact": "A-0.color.ep",
+        "bytes": 4613,
+        "headerEditionCode": 0,
+        "headerPanel": 0,
+        "decodesToNativeSlots": true,
+        "colorCounts": {
+          "paper": 15989,
+          "black": 2145,
+          "red": 298
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "产物 B-0.black.upd 4618 B <= 16 KiB",
+      "details": {
+        "artifact": "B-0.black.upd",
+        "bytes": 4618,
+        "sizeUnder16KiB": true,
+        "decodesToCorrectBlackProjection": true,
+        "blackCounts": {
+          "paper": 16254,
+          "black": 2178,
+          "red": 0
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "产物 B-0.black.upd 独立解码==正确黑字投影（红槽=0）",
+      "details": {
+        "artifact": "B-0.black.upd",
+        "bytes": 4618,
+        "sizeUnder16KiB": true,
+        "decodesToCorrectBlackProjection": true,
+        "blackCounts": {
+          "paper": 16254,
+          "black": 2178,
+          "red": 0
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "产物 B-0.black.upd 解码后红墨槽数量为 0",
+      "details": {
+        "paper": 16254,
+        "black": 2178,
+        "red": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "产物 B-0.color.ep 独立解码==B.raw[0] 原生色槽",
+      "details": {
+        "artifact": "B-0.color.ep",
+        "bytes": 4613,
+        "headerEditionCode": 1,
+        "headerPanel": 0,
+        "decodesToNativeSlots": true,
+        "colorCounts": {
+          "paper": 15814,
+          "black": 2178,
+          "red": 440
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "验收视口固定 800×640",
+      "details": {
+        "width": 800,
+        "height": 640
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 导航到首黑完整仅产生 1 个 /panels/ 画面请求（实际 1：/panels/frames/A-0.black.upd）",
+      "details": [
+        "/panels/frames/A-0.black.upd"
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F0 黑字首看请求的是紧凑帧 A-0.black.upd",
+      "details": [
+        "/panels/frames/A-0.black.upd"
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F0 A-0.black.upd 响应体 4618 B（实际 4618）",
+      "details": {
+        "seq": 4,
+        "url": "http://127.0.0.1:4173/panels/frames/A-0.black.upd",
+        "pathname": "/panels/frames/A-0.black.upd",
+        "status": 200,
+        "resourceType": "fetch",
+        "contentLengthHeader": 0,
+        "bodyBytes": 4618,
+        "bodySettled": true,
+        "bodyPromise": {}
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 黑字帧响应体 4618 B <= 16384 B",
+      "details": {
+        "budget": 16384
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 浏览器实际收到面板资料 transferSize 合计 462 B <= 16384 B（含响应头）",
+      "details": {
+        "panelTiming": [
+          {
+            "name": "http://127.0.0.1:4173/panels/frames/A-0.black.upd",
+            "transferSize": 462,
+            "encodedBodySize": 162,
+            "decodedBodySize": 4618,
+            "durationMs": 16.1
+          }
+        ],
+        "panelTransferBytes": 462
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 面板编码体合计 162 B <= 16384 B",
+      "details": {
+        "panelEncodedBytes": 162
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 窗口内面板响应体合计 4618 B <= 16384 B",
+      "details": {
+        "f0PanelBodyBytes": 4618
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 冷启动不整份拉取 A.raw/B.raw（55296 B）",
+      "details": null
+    },
+    {
+      "ok": true,
+      "message": "F0 #target 画布可读",
+      "details": {
+        "missing": false,
+        "width": 192,
+        "height": 96,
+        "rgbaB64": "9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv/39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05/8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05/8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a/xcdGv8XHRr/Fx0a//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/9/Tn//f05//39Of/",
+        "counts": {
+          "paper": 16287,
+          "black": 2145,
+          "red": 0
+        },
+        "offPalette": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 真实 #target 画布 RGBA 与 A 东厅正确黑字投影逐字节一致",
+      "details": {
+        "ok": true,
+        "mismatchedBytes": 0,
+        "firstIndex": -1,
+        "gotLength": 73728,
+        "expectedLength": 73728
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 画布真实色槽计数 黑=2145/红=0（实际 黑=2145 红=0，纸白=16287）",
+      "details": {
+        "paper": 16287,
+        "black": 2145,
+        "red": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 画布全部像素落在三个确定性调色板色值上",
+      "details": {
+        "offPalette": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 main data-proof-key/state = A-0-black/complete",
+      "details": {
+        "ready": "A-0-black",
+        "proofKey": "A-0-black",
+        "proofState": "complete",
+        "proofEdition": "A",
+        "proofPanel": "0",
+        "proofMode": "black"
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 #black 复选框为勾选（黑字模式）",
+      "details": {
+        "blackChecked": true
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 「黑字校样」分段按钮为激活态",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        },
+        {
+          "id": "mode-color",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F0 激活按钮计算背景为墨色 #171D1A（无过渡中间态）",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        },
+        {
+          "id": "mode-color",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F0 页面内首黑预算台账 data-pass=true 且 bytes=4618",
+      "details": {
+        "bytes": 4618,
+        "limit": 16384,
+        "pass": "true",
+        "text": "首次黑字帧 A-0.black.upd 实际收到 4618 B （≈ 4.51 KiB）≤ 16 KiB：达标； 该帧仅含当前版原生黑墨，红槽位置留纸白。"
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 window.__proofDesk 报告 A-0-black 已完成",
+      "details": {
+        "edition": "A",
+        "position": 0,
+        "mode": "black",
+        "key": "A-0-black",
+        "state": "complete",
+        "renderedKey": "A-0-black",
+        "error": null,
+        "waitMs": 19.6,
+        "completedAtMs": 115.39999999850988
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0 页面帧台账记录 A-0-black 实际收到 4618 B",
+      "details": [
+        {
+          "seq": 1,
+          "key": "A-0-black",
+          "mode": "black",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4618,
+          "ms": 17.4
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F1 main 数据契约 = A-0-color（版次 A/展位 0/模式 color）",
+      "details": {
+        "ready": "A-0-color",
+        "proofKey": "A-0-color",
+        "proofState": "complete",
+        "proofEdition": "A",
+        "proofPanel": "0",
+        "proofMode": "color"
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 #target 真实画布为 192×96",
+      "details": {
+        "width": 192,
+        "height": 96
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 真实画布 RGBA 与独立计算的期望色槽逐字节一致",
+      "details": {
+        "ok": true,
+        "mismatchedBytes": 0,
+        "firstIndex": -1,
+        "gotLength": 73728,
+        "expectedLength": 73728
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 画布真实色槽计数 白15989/黑2145/红298（实际 白15989/黑2145/红298）",
+      "details": {
+        "expected": {
+          "paper": 15989,
+          "black": 2145,
+          "red": 298
+        },
+        "actual": {
+          "paper": 15989,
+          "black": 2145,
+          "red": 298
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 画布像素全部属于确定性三色板",
+      "details": {
+        "offPalette": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 #black 勾选态=false",
+      "details": {
+        "blackChecked": false
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 「三色恢复」按钮激活且 aria-pressed=true",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        },
+        {
+          "id": "mode-color",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F1 激活按钮计算背景为墨色 #171D1A（切换后即为确定态）",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        },
+        {
+          "id": "mode-color",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F1 __proofDesk 完成键=A-0-color",
+      "details": {
+        "edition": "A",
+        "position": 0,
+        "mode": "color",
+        "key": "A-0-color",
+        "state": "complete",
+        "renderedKey": "A-0-color",
+        "error": null,
+        "waitMs": 21,
+        "completedAtMs": 300.0999999977648
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 本次切换恰好新增 1 个面板帧请求（实际 1：/panels/frames/A-0.color.ep）",
+      "details": [
+        "/panels/frames/A-0.color.ep"
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F1 新取 A-0.color.ep 且 HTTP 200",
+      "details": {
+        "seq": 5,
+        "url": "http://127.0.0.1:4173/panels/frames/A-0.color.ep",
+        "pathname": "/panels/frames/A-0.color.ep",
+        "status": 200,
+        "resourceType": "fetch",
+        "contentLengthHeader": 0,
+        "bodyBytes": 4613,
+        "bodySettled": true,
+        "bodyPromise": {}
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 A-0.color.ep 实际收到 4613 B（实际 4613）",
+      "details": {
+        "seq": 5,
+        "url": "http://127.0.0.1:4173/panels/frames/A-0.color.ep",
+        "pathname": "/panels/frames/A-0.color.ep",
+        "status": 200,
+        "resourceType": "fetch",
+        "contentLengthHeader": 0,
+        "bodyBytes": 4613,
+        "bodySettled": true,
+        "bodyPromise": {}
+      }
+    },
+    {
+      "ok": true,
+      "message": "F1 页面帧台账记录 A-0-color 新收 4613 B",
+      "details": {
+        "seq": 2,
+        "key": "A-0-color",
+        "mode": "color",
+        "edition": "A",
+        "position": 0,
+        "cached": false,
+        "bytes": 4613,
+        "ms": 20.1
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 main 数据契约 = B-0-color（版次 B/展位 0/模式 color）",
+      "details": {
+        "ready": "B-0-color",
+        "proofKey": "B-0-color",
+        "proofState": "complete",
+        "proofEdition": "B",
+        "proofPanel": "0",
+        "proofMode": "color"
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 #target 真实画布为 192×96",
+      "details": {
+        "width": 192,
+        "height": 96
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 真实画布 RGBA 与独立计算的期望色槽逐字节一致",
+      "details": {
+        "ok": true,
+        "mismatchedBytes": 0,
+        "firstIndex": -1,
+        "gotLength": 73728,
+        "expectedLength": 73728
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 画布真实色槽计数 白15814/黑2178/红440（实际 白15814/黑2178/红440）",
+      "details": {
+        "expected": {
+          "paper": 15814,
+          "black": 2178,
+          "red": 440
+        },
+        "actual": {
+          "paper": 15814,
+          "black": 2178,
+          "red": 440
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 画布像素全部属于确定性三色板",
+      "details": {
+        "offPalette": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 #black 勾选态=false",
+      "details": {
+        "blackChecked": false
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 「三色恢复」按钮激活且 aria-pressed=true",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        },
+        {
+          "id": "mode-color",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F2 激活按钮计算背景为墨色 #171D1A（切换后即为确定态）",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        },
+        {
+          "id": "mode-color",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F2 __proofDesk 完成键=B-0-color",
+      "details": {
+        "edition": "B",
+        "position": 0,
+        "mode": "color",
+        "key": "B-0-color",
+        "state": "complete",
+        "renderedKey": "B-0-color",
+        "error": null,
+        "waitMs": 18.1,
+        "completedAtMs": 401.30000000074506
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 本次切换恰好新增 1 个面板帧请求（实际 1：/panels/frames/B-0.color.ep）",
+      "details": [
+        "/panels/frames/B-0.color.ep"
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F2 新取 B-0.color.ep 且 HTTP 200",
+      "details": {
+        "seq": 6,
+        "url": "http://127.0.0.1:4173/panels/frames/B-0.color.ep",
+        "pathname": "/panels/frames/B-0.color.ep",
+        "status": 200,
+        "resourceType": "fetch",
+        "contentLengthHeader": 0,
+        "bodyBytes": 4613,
+        "bodySettled": true,
+        "bodyPromise": {}
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 B-0.color.ep 实际收到 4613 B（实际 4613）",
+      "details": {
+        "seq": 6,
+        "url": "http://127.0.0.1:4173/panels/frames/B-0.color.ep",
+        "pathname": "/panels/frames/B-0.color.ep",
+        "status": 200,
+        "resourceType": "fetch",
+        "contentLengthHeader": 0,
+        "bodyBytes": 4613,
+        "bodySettled": true,
+        "bodyPromise": {}
+      }
+    },
+    {
+      "ok": true,
+      "message": "F2 页面帧台账记录 B-0-color 新收 4613 B",
+      "details": {
+        "seq": 3,
+        "key": "B-0-color",
+        "mode": "color",
+        "edition": "B",
+        "position": 0,
+        "cached": false,
+        "bytes": 4613,
+        "ms": 17.3
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 main 数据契约 = B-0-black（版次 B/展位 0/模式 black）",
+      "details": {
+        "ready": "B-0-black",
+        "proofKey": "B-0-black",
+        "proofState": "complete",
+        "proofEdition": "B",
+        "proofPanel": "0",
+        "proofMode": "black"
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 #target 真实画布为 192×96",
+      "details": {
+        "width": 192,
+        "height": 96
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 真实画布 RGBA 与独立计算的期望色槽逐字节一致",
+      "details": {
+        "ok": true,
+        "mismatchedBytes": 0,
+        "firstIndex": -1,
+        "gotLength": 73728,
+        "expectedLength": 73728
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 画布真实色槽计数 白16254/黑2178/红0（实际 白16254/黑2178/红0）",
+      "details": {
+        "expected": {
+          "paper": 16254,
+          "black": 2178,
+          "red": 0
+        },
+        "actual": {
+          "paper": 16254,
+          "black": 2178,
+          "red": 0
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 画布像素全部属于确定性三色板",
+      "details": {
+        "offPalette": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 #black 勾选态=true",
+      "details": {
+        "blackChecked": true
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 「黑字校样」按钮激活且 aria-pressed=true",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        },
+        {
+          "id": "mode-color",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F3 激活按钮计算背景为墨色 #171D1A（切换后即为确定态）",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        },
+        {
+          "id": "mode-color",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F3 __proofDesk 完成键=B-0-black",
+      "details": {
+        "edition": "B",
+        "position": 0,
+        "mode": "black",
+        "key": "B-0-black",
+        "state": "complete",
+        "renderedKey": "B-0-black",
+        "error": null,
+        "waitMs": 29.1,
+        "completedAtMs": 555.3000000007451
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 本次切换恰好新增 1 个面板帧请求（实际 1：/panels/frames/B-0.black.upd）",
+      "details": [
+        "/panels/frames/B-0.black.upd"
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F3 新取 B-0.black.upd 且 HTTP 200",
+      "details": {
+        "seq": 7,
+        "url": "http://127.0.0.1:4173/panels/frames/B-0.black.upd",
+        "pathname": "/panels/frames/B-0.black.upd",
+        "status": 200,
+        "resourceType": "fetch",
+        "contentLengthHeader": 0,
+        "bodyBytes": 4618,
+        "bodySettled": true,
+        "bodyPromise": {}
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 B-0.black.upd 实际收到 4618 B（实际 4618）",
+      "details": {
+        "seq": 7,
+        "url": "http://127.0.0.1:4173/panels/frames/B-0.black.upd",
+        "pathname": "/panels/frames/B-0.black.upd",
+        "status": 200,
+        "resourceType": "fetch",
+        "contentLengthHeader": 0,
+        "bodyBytes": 4618,
+        "bodySettled": true,
+        "bodyPromise": {}
+      }
+    },
+    {
+      "ok": true,
+      "message": "F3 页面帧台账记录 B-0-black 新收 4618 B",
+      "details": {
+        "seq": 4,
+        "key": "B-0-black",
+        "mode": "black",
+        "edition": "B",
+        "position": 0,
+        "cached": false,
+        "bytes": 4618,
+        "ms": 28
+      }
+    },
+    {
+      "ok": true,
+      "message": "F4 main 数据契约 = B-0-color（版次 B/展位 0/模式 color）",
+      "details": {
+        "ready": "B-0-color",
+        "proofKey": "B-0-color",
+        "proofState": "complete",
+        "proofEdition": "B",
+        "proofPanel": "0",
+        "proofMode": "color"
+      }
+    },
+    {
+      "ok": true,
+      "message": "F4 #target 真实画布为 192×96",
+      "details": {
+        "width": 192,
+        "height": 96
+      }
+    },
+    {
+      "ok": true,
+      "message": "F4 真实画布 RGBA 与独立计算的期望色槽逐字节一致",
+      "details": {
+        "ok": true,
+        "mismatchedBytes": 0,
+        "firstIndex": -1,
+        "gotLength": 73728,
+        "expectedLength": 73728
+      }
+    },
+    {
+      "ok": true,
+      "message": "F4 画布真实色槽计数 白15814/黑2178/红440（实际 白15814/黑2178/红440）",
+      "details": {
+        "expected": {
+          "paper": 15814,
+          "black": 2178,
+          "red": 440
+        },
+        "actual": {
+          "paper": 15814,
+          "black": 2178,
+          "red": 440
+        }
+      }
+    },
+    {
+      "ok": true,
+      "message": "F4 画布像素全部属于确定性三色板",
+      "details": {
+        "offPalette": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "F4 #black 勾选态=false",
+      "details": {
+        "blackChecked": false
+      }
+    },
+    {
+      "ok": true,
+      "message": "F4 「三色恢复」按钮激活且 aria-pressed=true",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        },
+        {
+          "id": "mode-color",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F4 激活按钮计算背景为墨色 #171D1A（切换后即为确定态）",
+      "details": [
+        {
+          "id": "mode-black",
+          "active": false,
+          "ariaPressed": "false",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(23, 29, 26)"
+        },
+        {
+          "id": "mode-color",
+          "active": true,
+          "ariaPressed": "true",
+          "bg": "rgb(23, 29, 26)",
+          "color": "rgb(247, 244, 231)"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "message": "F4 __proofDesk 完成键=B-0-color",
+      "details": {
+        "edition": "B",
+        "position": 0,
+        "mode": "color",
+        "key": "B-0-color",
+        "state": "complete",
+        "renderedKey": "B-0-color",
+        "error": null,
+        "waitMs": 0.8,
+        "completedAtMs": 674.3999999985099
+      }
+    },
+    {
+      "ok": true,
+      "message": "F4 缓存命中：本次切换无新的 /panels/ 网络请求（实际 0）",
+      "details": []
+    },
+    {
+      "ok": true,
+      "message": "F4 帧台账记录缓存命中、新增 0 B",
+      "details": {
+        "seq": 5,
+        "key": "B-0-color",
+        "mode": "color",
+        "edition": "B",
+        "position": 0,
+        "cached": true,
+        "bytes": 0,
+        "ms": 0
+      }
+    },
+    {
+      "ok": true,
+      "message": "F0–F4 全程浏览器未请求整份 A.raw/B.raw（核对流程未在本序列触发）",
+      "details": []
+    }
+  ],
+  "failures": [],
+  "artifactChecks": [
+    {
+      "artifact": "A-0.black.upd",
+      "bytes": 4618,
+      "sizeUnder16KiB": true,
+      "decodesToCorrectBlackProjection": true,
+      "blackCounts": {
+        "paper": 16287,
+        "black": 2145,
+        "red": 0
+      }
+    },
+    {
+      "artifact": "A-0.color.ep",
+      "bytes": 4613,
+      "headerEditionCode": 0,
+      "headerPanel": 0,
+      "decodesToNativeSlots": true,
+      "colorCounts": {
+        "paper": 15989,
+        "black": 2145,
+        "red": 298
+      }
+    },
+    {
+      "artifact": "B-0.black.upd",
+      "bytes": 4618,
+      "sizeUnder16KiB": true,
+      "decodesToCorrectBlackProjection": true,
+      "blackCounts": {
+        "paper": 16254,
+        "black": 2178,
+        "red": 0
+      }
+    },
+    {
+      "artifact": "B-0.color.ep",
+      "bytes": 4613,
+      "headerEditionCode": 1,
+      "headerPanel": 0,
+      "decodesToNativeSlots": true,
+      "colorCounts": {
+        "paper": 15814,
+        "black": 2178,
+        "red": 440
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "F0",
+      "title": "F0 冷开 A版·东厅·黑字校样",
+      "key": "A-0-black",
+      "wallMsFromNavigationToComplete": 154.79,
+      "appWaitMs": 19.6,
+      "budget": {
+        "limitBytes": 16384,
+        "blackArtifact": "panels/frames/A-0.black.upd",
+        "blackArtifactBodyBytes": 4618,
+        "blackArtifactContentLengthHeader": 0,
+        "panelTransferSizeSum": 462,
+        "panelEncodedBodySum": 162,
+        "panelResponseBodySum": 4618,
+        "panelRequestCount": 1,
+        "pass": true
+      },
+      "canvas": {
+        "compare": {
+          "ok": true,
+          "mismatchedBytes": 0,
+          "firstIndex": -1,
+          "gotLength": 73728,
+          "expectedLength": 73728
+        },
+        "counts": {
+          "paper": 16287,
+          "black": 2145,
+          "red": 0
+        },
+        "offPalette": 0
+      },
+      "controlState": {
+        "main": {
+          "ready": "A-0-black",
+          "proofKey": "A-0-black",
+          "proofState": "complete",
+          "proofEdition": "A",
+          "proofPanel": "0",
+          "proofMode": "black"
+        },
+        "blackChecked": true,
+        "modeButtons": [
+          {
+            "id": "mode-black",
+            "active": true,
+            "ariaPressed": "true",
+            "bg": "rgb(23, 29, 26)",
+            "color": "rgb(247, 244, 231)"
+          },
+          {
+            "id": "mode-color",
+            "active": false,
+            "ariaPressed": "false",
+            "bg": "rgb(255, 255, 255)",
+            "color": "rgb(23, 29, 26)"
+          }
+        ],
+        "budgetNote": {
+          "bytes": 4618,
+          "limit": 16384,
+          "pass": "true",
+          "text": "首次黑字帧 A-0.black.upd 实际收到 4618 B （≈ 4.51 KiB）≤ 16 KiB：达标； 该帧仅含当前版原生黑墨，红槽位置留纸白。"
+        },
+        "desk": {
+          "edition": "A",
+          "position": 0,
+          "mode": "black",
+          "key": "A-0-black",
+          "state": "complete",
+          "renderedKey": "A-0-black",
+          "error": null,
+          "waitMs": 19.6,
+          "completedAtMs": 115.39999999850988
+        }
+      },
+      "panelResourceTiming": [
+        {
+          "name": "http://127.0.0.1:4173/panels/frames/A-0.black.upd",
+          "transferSize": 462,
+          "encodedBodySize": 162,
+          "decodedBodySize": 4618,
+          "durationMs": 16.1
+        }
+      ],
+      "panelNetwork": [
+        {
+          "pathname": "/panels/frames/A-0.black.upd",
+          "status": 200,
+          "bodyBytes": 4618,
+          "contentLengthHeader": 0
+        }
+      ],
+      "frameLedgerRows": [
+        {
+          "seq": 1,
+          "key": "A-0-black",
+          "mode": "black",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4618,
+          "ms": 17.4
+        }
+      ]
+    },
+    {
+      "id": "F1",
+      "title": "白班接手：A 恢复三色",
+      "note": "取消「只查黑字」，按 A 版东厅原生色槽画回红墨；需新取三色帧 4613 B。",
+      "key": "A-0-color",
+      "edition": "A",
+      "panel": 0,
+      "positionLabel": "东厅",
+      "mode": "color",
+      "wallMsActionToComplete": 123.55,
+      "appWaitMs": 21,
+      "canvas": {
+        "compare": {
+          "ok": true,
+          "mismatchedBytes": 0,
+          "firstIndex": -1,
+          "gotLength": 73728,
+          "expectedLength": 73728
+        },
+        "counts": {
+          "paper": 15989,
+          "black": 2145,
+          "red": 298
+        },
+        "offPalette": 0
+      },
+      "expectedCounts": {
+        "paper": 15989,
+        "black": 2145,
+        "red": 298
+      },
+      "controls": {
+        "main": {
+          "ready": "A-0-color",
+          "proofKey": "A-0-color",
+          "proofState": "complete",
+          "proofEdition": "A",
+          "proofPanel": "0",
+          "proofMode": "color"
+        },
+        "blackChecked": false,
+        "modeButtons": [
+          {
+            "id": "mode-black",
+            "active": false,
+            "ariaPressed": "false",
+            "bg": "rgb(255, 255, 255)",
+            "color": "rgb(23, 29, 26)"
+          },
+          {
+            "id": "mode-color",
+            "active": true,
+            "ariaPressed": "true",
+            "bg": "rgb(23, 29, 26)",
+            "color": "rgb(247, 244, 231)"
+          }
+        ]
+      },
+      "desk": {
+        "edition": "A",
+        "position": 0,
+        "mode": "color",
+        "key": "A-0-color",
+        "state": "complete",
+        "renderedKey": "A-0-color",
+        "error": null,
+        "waitMs": 21,
+        "completedAtMs": 300.0999999977648
+      },
+      "newPanelRequests": [
+        {
+          "pathname": "/panels/frames/A-0.color.ep",
+          "status": 200,
+          "bodyBytes": 4613,
+          "contentLengthHeader": 0
+        }
+      ],
+      "ledgerRow": {
+        "seq": 2,
+        "key": "A-0-color",
+        "mode": "color",
+        "edition": "A",
+        "position": 0,
+        "cached": false,
+        "bytes": 4613,
+        "ms": 20.1
+      },
+      "frameLedgerAll": [
+        {
+          "seq": 1,
+          "key": "A-0-black",
+          "mode": "black",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4618,
+          "ms": 17.4
+        },
+        {
+          "seq": 2,
+          "key": "A-0-color",
+          "mode": "color",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4613,
+          "ms": 20.1
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "切 B 三色",
+      "note": "版次 A→B，模式保持三色；取 B 版东厅原生三色帧 4613 B（红 440）。",
+      "key": "B-0-color",
+      "edition": "B",
+      "panel": 0,
+      "positionLabel": "东厅",
+      "mode": "color",
+      "wallMsActionToComplete": 60.03,
+      "appWaitMs": 18.1,
+      "canvas": {
+        "compare": {
+          "ok": true,
+          "mismatchedBytes": 0,
+          "firstIndex": -1,
+          "gotLength": 73728,
+          "expectedLength": 73728
+        },
+        "counts": {
+          "paper": 15814,
+          "black": 2178,
+          "red": 440
+        },
+        "offPalette": 0
+      },
+      "expectedCounts": {
+        "paper": 15814,
+        "black": 2178,
+        "red": 440
+      },
+      "controls": {
+        "main": {
+          "ready": "B-0-color",
+          "proofKey": "B-0-color",
+          "proofState": "complete",
+          "proofEdition": "B",
+          "proofPanel": "0",
+          "proofMode": "color"
+        },
+        "blackChecked": false,
+        "modeButtons": [
+          {
+            "id": "mode-black",
+            "active": false,
+            "ariaPressed": "false",
+            "bg": "rgb(255, 255, 255)",
+            "color": "rgb(23, 29, 26)"
+          },
+          {
+            "id": "mode-color",
+            "active": true,
+            "ariaPressed": "true",
+            "bg": "rgb(23, 29, 26)",
+            "color": "rgb(247, 244, 231)"
+          }
+        ]
+      },
+      "desk": {
+        "edition": "B",
+        "position": 0,
+        "mode": "color",
+        "key": "B-0-color",
+        "state": "complete",
+        "renderedKey": "B-0-color",
+        "error": null,
+        "waitMs": 18.1,
+        "completedAtMs": 401.30000000074506
+      },
+      "newPanelRequests": [
+        {
+          "pathname": "/panels/frames/B-0.color.ep",
+          "status": 200,
+          "bodyBytes": 4613,
+          "contentLengthHeader": 0
+        }
+      ],
+      "ledgerRow": {
+        "seq": 3,
+        "key": "B-0-color",
+        "mode": "color",
+        "edition": "B",
+        "position": 0,
+        "cached": false,
+        "bytes": 4613,
+        "ms": 17.3
+      },
+      "frameLedgerAll": [
+        {
+          "seq": 1,
+          "key": "A-0-black",
+          "mode": "black",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4618,
+          "ms": 17.4
+        },
+        {
+          "seq": 2,
+          "key": "A-0-color",
+          "mode": "color",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4613,
+          "ms": 20.1
+        },
+        {
+          "seq": 3,
+          "key": "B-0-color",
+          "mode": "color",
+          "edition": "B",
+          "position": 0,
+          "cached": false,
+          "bytes": 4613,
+          "ms": 17.3
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "title": "切 B 黑字",
+      "note": "勾选「只查黑字」；B 版东厅仅保留原生黑墨 2178，440 个红位全部留纸白；取紧凑黑字帧 4618 B。",
+      "key": "B-0-black",
+      "edition": "B",
+      "panel": 0,
+      "positionLabel": "东厅",
+      "mode": "black",
+      "wallMsActionToComplete": 118.16,
+      "appWaitMs": 29.1,
+      "canvas": {
+        "compare": {
+          "ok": true,
+          "mismatchedBytes": 0,
+          "firstIndex": -1,
+          "gotLength": 73728,
+          "expectedLength": 73728
+        },
+        "counts": {
+          "paper": 16254,
+          "black": 2178,
+          "red": 0
+        },
+        "offPalette": 0
+      },
+      "expectedCounts": {
+        "paper": 16254,
+        "black": 2178,
+        "red": 0
+      },
+      "controls": {
+        "main": {
+          "ready": "B-0-black",
+          "proofKey": "B-0-black",
+          "proofState": "complete",
+          "proofEdition": "B",
+          "proofPanel": "0",
+          "proofMode": "black"
+        },
+        "blackChecked": true,
+        "modeButtons": [
+          {
+            "id": "mode-black",
+            "active": true,
+            "ariaPressed": "true",
+            "bg": "rgb(23, 29, 26)",
+            "color": "rgb(247, 244, 231)"
+          },
+          {
+            "id": "mode-color",
+            "active": false,
+            "ariaPressed": "false",
+            "bg": "rgb(255, 255, 255)",
+            "color": "rgb(23, 29, 26)"
+          }
+        ]
+      },
+      "desk": {
+        "edition": "B",
+        "position": 0,
+        "mode": "black",
+        "key": "B-0-black",
+        "state": "complete",
+        "renderedKey": "B-0-black",
+        "error": null,
+        "waitMs": 29.1,
+        "completedAtMs": 555.3000000007451
+      },
+      "newPanelRequests": [
+        {
+          "pathname": "/panels/frames/B-0.black.upd",
+          "status": 200,
+          "bodyBytes": 4618,
+          "contentLengthHeader": 0
+        }
+      ],
+      "ledgerRow": {
+        "seq": 4,
+        "key": "B-0-black",
+        "mode": "black",
+        "edition": "B",
+        "position": 0,
+        "cached": false,
+        "bytes": 4618,
+        "ms": 28
+      },
+      "frameLedgerAll": [
+        {
+          "seq": 1,
+          "key": "A-0-black",
+          "mode": "black",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4618,
+          "ms": 17.4
+        },
+        {
+          "seq": 2,
+          "key": "A-0-color",
+          "mode": "color",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4613,
+          "ms": 20.1
+        },
+        {
+          "seq": 3,
+          "key": "B-0-color",
+          "mode": "color",
+          "edition": "B",
+          "position": 0,
+          "cached": false,
+          "bytes": 4613,
+          "ms": 17.3
+        },
+        {
+          "seq": 4,
+          "key": "B-0-black",
+          "mode": "black",
+          "edition": "B",
+          "position": 0,
+          "cached": false,
+          "bytes": 4618,
+          "ms": 28
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "title": "切 B 三色",
+      "note": "再次恢复 B 三色；F2 已缓存 B-0.color.ep，本次新增画面资料 0 B，仅本地重绘。",
+      "key": "B-0-color",
+      "edition": "B",
+      "panel": 0,
+      "positionLabel": "东厅",
+      "mode": "color",
+      "wallMsActionToComplete": 60.1,
+      "appWaitMs": 0.8,
+      "canvas": {
+        "compare": {
+          "ok": true,
+          "mismatchedBytes": 0,
+          "firstIndex": -1,
+          "gotLength": 73728,
+          "expectedLength": 73728
+        },
+        "counts": {
+          "paper": 15814,
+          "black": 2178,
+          "red": 440
+        },
+        "offPalette": 0
+      },
+      "expectedCounts": {
+        "paper": 15814,
+        "black": 2178,
+        "red": 440
+      },
+      "controls": {
+        "main": {
+          "ready": "B-0-color",
+          "proofKey": "B-0-color",
+          "proofState": "complete",
+          "proofEdition": "B",
+          "proofPanel": "0",
+          "proofMode": "color"
+        },
+        "blackChecked": false,
+        "modeButtons": [
+          {
+            "id": "mode-black",
+            "active": false,
+            "ariaPressed": "false",
+            "bg": "rgb(255, 255, 255)",
+            "color": "rgb(23, 29, 26)"
+          },
+          {
+            "id": "mode-color",
+            "active": true,
+            "ariaPressed": "true",
+            "bg": "rgb(23, 29, 26)",
+            "color": "rgb(247, 244, 231)"
+          }
+        ]
+      },
+      "desk": {
+        "edition": "B",
+        "position": 0,
+        "mode": "color",
+        "key": "B-0-color",
+        "state": "complete",
+        "renderedKey": "B-0-color",
+        "error": null,
+        "waitMs": 0.8,
+        "completedAtMs": 674.3999999985099
+      },
+      "newPanelRequests": [],
+      "ledgerRow": {
+        "seq": 5,
+        "key": "B-0-color",
+        "mode": "color",
+        "edition": "B",
+        "position": 0,
+        "cached": true,
+        "bytes": 0,
+        "ms": 0
+      },
+      "frameLedgerAll": [
+        {
+          "seq": 1,
+          "key": "A-0-black",
+          "mode": "black",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4618,
+          "ms": 17.4
+        },
+        {
+          "seq": 2,
+          "key": "A-0-color",
+          "mode": "color",
+          "edition": "A",
+          "position": 0,
+          "cached": false,
+          "bytes": 4613,
+          "ms": 20.1
+        },
+        {
+          "seq": 3,
+          "key": "B-0-color",
+          "mode": "color",
+          "edition": "B",
+          "position": 0,
+          "cached": false,
+          "bytes": 4613,
+          "ms": 17.3
+        },
+        {
+          "seq": 4,
+          "key": "B-0-black",
+          "mode": "black",
+          "edition": "B",
+          "position": 0,
+          "cached": false,
+          "bytes": 4618,
+          "ms": 28
+        },
+        {
+          "seq": 5,
+          "key": "B-0-color",
+          "mode": "color",
+          "edition": "B",
+          "position": 0,
+          "cached": true,
+          "bytes": 0,
+          "ms": 0
+        }
+      ]
+    }
+  ],
+  "allNetwork": [
+    {
+      "seq": 1,
+      "pathname": "/",
+      "status": 200,
+      "resourceType": "document",
+      "bodyBytes": 483
+    },
+    {
+      "seq": 2,
+      "pathname": "/assets/index-Bs3awjwv.css",
+      "status": 200,
+      "resourceType": "stylesheet",
+      "bodyBytes": 7923
+    },
+    {
+      "seq": 3,
+      "pathname": "/assets/index-D6IaVsau.js",
+      "status": 200,
+      "resourceType": "script",
+      "bodyBytes": 212968
+    },
+    {
+      "seq": 4,
+      "pathname": "/panels/frames/A-0.black.upd",
+      "status": 200,
+      "resourceType": "fetch",
+      "bodyBytes": 4618
+    },
+    {
+      "seq": 5,
+      "pathname": "/panels/frames/A-0.color.ep",
+      "status": 200,
+      "resourceType": "fetch",
+      "bodyBytes": 4613
+    },
+    {
+      "seq": 6,
+      "pathname": "/panels/frames/B-0.color.ep",
+      "status": 200,
+      "resourceType": "fetch",
+      "bodyBytes": 4613
+    },
+    {
+      "seq": 7,
+      "pathname": "/panels/frames/B-0.black.upd",
+      "status": 200,
+      "resourceType": "fetch",
+      "bodyBytes": 4618
+    }
+  ]
+}
